@@ -1,0 +1,1 @@
+# insyncbd_wp_theme_2026
